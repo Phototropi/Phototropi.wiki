@@ -6,8 +6,6 @@ Im ersten Arbeitsschritt wurde die 3-D-Welt des Roboters hergestellt. Es wurden 
 
 Nachfolgend entstand die Implementierung eines Benutzerinterface, dass die Werte ausgibt und die Knöpfe enthält, die die einfache Arbeit mit dem Programm ermöglichen. Gleichzeitig wurden die Input-Parameter eingestellt und die Eingaben an die Simulation angepasst. 
 
-       Abbildung 13 Die Erste Variante von dem Programm
-
 Im nächsten Schritt wurde eine 3-D Struktur entworfen, um das einfache Programmieren der Robotersimulation zu ermöglichen. Dieser Schritt wurde so programmiert, dass man am Ende die Möglichkeit hat das fertige 3-D Modell schnell zu ersetzen. In diesem Schritt wurde für das Modell die einfachen Elemente Quader und Kugel benutzt. 
 
 Nachdem die  3-D Struktur fertiggestellt wurde, folgte als nächstes das Erstellen der Skripte für die Bewegung der Objekte. Dabei ist die Bewegung der Lichtquelle an den Roboter gebunden und diese erzeugt eine realistische Schattenbewegung.
